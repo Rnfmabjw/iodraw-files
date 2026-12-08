@@ -20,7 +20,10 @@
           <mxGeometry x="40" y="180" width="270" height="70" as="geometry" />
         </mxCell>
         <mxCell id="9jLyc1Lze4q80bsqnZS1-4" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;&lt;font face=&quot;微软雅黑&quot; color=&quot;#ffffff&quot;&gt;&lt;b style=&quot;&quot;&gt;建立TBM有限元模型&lt;/b&gt;&lt;/font&gt;&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;fillColor=#4f81bd;fillStyle=auto;strokeColor=none;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="420" y="350" width="270" height="70" as="geometry" />
+          <mxGeometry x="420" y="390" width="220" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="9jLyc1Lze4q80bsqnZS1-5" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;&lt;font face=&quot;微软雅黑&quot; color=&quot;#ffffff&quot;&gt;&lt;b style=&quot;&quot;&gt;建立TBM有限元模型&lt;/b&gt;&lt;/font&gt;&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;fillColor=#4f81bd;fillStyle=auto;strokeColor=none;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="430" y="400" width="220" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
