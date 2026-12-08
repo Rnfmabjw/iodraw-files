@@ -5,7 +5,7 @@
         <mxCell id="WIyWlLk6GJQsqaUBKTNV-0" />
         <mxCell id="WIyWlLk6GJQsqaUBKTNV-1" parent="WIyWlLk6GJQsqaUBKTNV-0" />
         <mxCell id="9jLyc1Lze4q80bsqnZS1-123" value="" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="-50" y="271" width="190" height="188" as="geometry" />
+          <mxGeometry x="-30" y="271" width="170" height="188" as="geometry" />
         </mxCell>
         <mxCell id="9jLyc1Lze4q80bsqnZS1-118" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="9jLyc1Lze4q80bsqnZS1-111" target="9jLyc1Lze4q80bsqnZS1-5">
           <mxGeometry relative="1" as="geometry" />
